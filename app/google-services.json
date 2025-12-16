@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "842381652233",
+    "project_id": "runbuddy-24278",
+    "storage_bucket": "runbuddy-24278.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842381652233:android:8a84b53e107fe764cea3d8",
+        "android_client_info": {
+          "package_name": "com.example.runbuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDN08LUa2TG_IV8oMdPdxHhN6xqyIUlZb8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

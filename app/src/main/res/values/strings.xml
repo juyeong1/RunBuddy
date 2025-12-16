@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RunBuddy</string>
+
+    <!-- 지도용 Android 제한 키 -->
+    <string name="google_maps_key">AIzaSyA170oBftSs83Tk_d1w1P-fhn69vbIWtd8</string>
+
+    <!-- Directions API / Geocoding API 서버용 키(제한 없음) -->
+    <string name="Server_Directions_Key">AIzaSyCmVese0if37HmDKfpJ53QJs0Z9NpXFvMQ</string>
+</resources>
